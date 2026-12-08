@@ -1,0 +1,6 @@
+obj/
+artifacts/*
+
+solutions.cu
+scenarios/*
+generate_scenarios.py

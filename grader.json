@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "tasks": {
+    "test-gpu": true,
+    "profile-gpu": false
+  }
+}
